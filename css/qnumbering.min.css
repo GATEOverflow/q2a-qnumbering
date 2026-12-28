@@ -1,28 +1,36 @@
 /* Q2A QNumbering */
 
 .qa-question-list-count {
-	color: inherit;
-	position: relative;
-	width: max-content;
+    display: inline-block;
+	font-size: 90%;
+    font-weight: 400;
+    margin-inline-end: 0.35em;
+    text-decoration: none;
+    cursor: default;
+    position: relative;
+	
+	background-color: rgb(0 0 0 / 10%);
+	color: #767676; /* Neutral mid-gray that stays legible in both light and dark modes */
+    padding: 2px .5rem;
+    border-radius: 6px;
 }
+
 .q-number-pad {
-	position: absolute;
-	z-index: 2;
-	-webkit-overflow-scrolling: touch;
-	transition: opacity .25s cubic-bezier(.4,0,.2,1);
-	will-change: opacity, visibility;
-	margin: 0 12px;
-	white-space: nowrap;
-	opacity: 0;
-	visibility: hidden;
+    position: absolute;
+    left: 0;
+    bottom: 140%;
+    z-index: 2;
+    -webkit-overflow-scrolling: touch;
 	background-color: rgb(0 0 0 / 90%);
-	color: #ffffff;
-	font-size: .75rem;
-	font-weight: initial;
 	padding: 4px 8px;
+	color: #ffffff;
+    opacity: 0;
+    visibility: hidden;
+    font-size: .75rem;
+    font-weight: initial;
+	white-space: nowrap;
 	border-radius: 0.3rem;
-	pointer-events: none;
-	box-shadow: 0 1px 3px 0 rgb(60 64 67 / 30%), 0 4px 8px 3px rgb(60 64 67 / 15%);
+    pointer-events: none;
 }
 .qa-question-list-count:hover .q-number-pad {
     display: initial !important;
