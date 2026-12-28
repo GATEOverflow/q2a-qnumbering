@@ -1,5 +1,5 @@
 Q2A QNumbering
 ==============
 
-This plugin ~~replaces the views count in questions list with~~ **adds** a numbering from 1 to listcount. This is useful for sites where users want to browse each and every question (as in for studying)
+Adds sequential numbers (#1, #2, #3...) before question titles on the Questions page, continuing across paginated pages. Ideal for study or directory sites where users want to track their progress while browsing through every question.Adds sequential numbers (#1, #2, #3...) before question titles on the Questions page, continuing across paginated pages. Ideal for study or directory sites where users want to track their progress while browsing through every question.
 
